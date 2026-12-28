@@ -65,6 +65,16 @@ const getFacebookHandle = (url) => {
   }
 };
 
+function Credit({ darkMode }) {
+  return (
+    <p className={`mt-6 text-center text-xs sm:text-sm ${darkMode ? 'text-gray-300' : 'text-gray-600'}`}>
+      Built by{' '}
+      <a className="underline underline-offset-2" href="https://charlespuraportfolio.vercel.app" target="_blank" rel="noopener">Charles Pura</a> ·{' '}
+      <a className="underline underline-offset-2" href="https://github.com/charlespura" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  );
+}
+
 function App() {
   const [username, setUsername] = useState("");
   const [userLinks, setUserLinks] = useState([]);
@@ -680,6 +690,7 @@ function App() {
               </div>
             )}
           </div>
+          <Credit darkMode={darkMode} />
         </div>
       </div>
     );
@@ -898,6 +909,7 @@ function App() {
           <div className="flex justify-center gap-4 mt-3 sm:mt-4">
             <span className="text-xs sm:text-sm opacity-75">✨ Password protected • Cloud saved</span>
           </div>
+          <Credit darkMode={darkMode} />
         </div>
       </div>
 
