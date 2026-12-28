@@ -69,7 +69,7 @@ function Credit({ darkMode }) {
   return (
     <p className={`mt-6 text-center text-xs sm:text-sm ${darkMode ? 'text-gray-300' : 'text-gray-600'}`}>
       Built by{' '}
-      <a className="underline underline-offset-2" href="https://charlespuraportfolio.vercel.app" target="_blank" rel="noopener">Charles Pura</a> ·{' '}
+      <a className="underline underline-offset-2" href="https://charlespura.vercel.app" target="_blank" rel="noopener">Charles Pura</a> ·{' '}
       <a className="underline underline-offset-2" href="https://github.com/charlespura" target="_blank" rel="noopener">GitHub</a>
     </p>
   );

@@ -267,7 +267,7 @@ This project is open source under the **MIT License**.
 * GitHub: [@charlespura](https://github.com/charlespura)
 * Facebook: [charlespuracp](https://www.facebook.com/charlespuracp)
 * Instagram: [@charlespura19](https://www.instagram.com/charlespura19)
-* Portfolio: [charlespuraportfolio.vercel.app](https://charlespuraportfolio.vercel.app)
+* Portfolio: [charlespura.vercel.app](https://charlespura.vercel.app)
 
 ---
 
@@ -291,4 +291,4 @@ This project is open source under the **MIT License**.
 <img width="800" height="500" alt="Screenshot 2026-02-17 at 6 09 03 PM" src="https://github.com/user-attachments/assets/aaa5b965-f5a1-4de4-a7d2-27c613c48115" />
 
 
-Made with ❤️ by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
+Made with ❤️ by [Charles Pura](https://charlespura.vercel.app) · [GitHub](https://github.com/charlespura)
